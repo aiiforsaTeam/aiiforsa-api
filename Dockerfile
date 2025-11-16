@@ -4,7 +4,7 @@
 # ==========================================
 
 # Stage 1: Build
-FROM node:20-alpine AS builder
+FROM node:25-alpine AS builder
 
 # Set working directory
 WORKDIR /app
@@ -31,7 +31,7 @@ RUN npm run build
 
 # ==========================================
 # Stage 2: Production
-FROM node:20-alpine AS production
+FROM node:25-alpine AS production
 
 # Install security updates
 RUN apk upgrade --no-cache && \
