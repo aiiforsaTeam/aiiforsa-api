@@ -47,7 +47,7 @@
     "@nestjs/typeorm": "^11.0.0",
     "@prisma/client": "^6.16.2",
     "@types/bcryptjs": "^2.4.6",
-    "@types/form-data": "^2.2.1",
+    "@types/form-data": "^2.5.2",
     "@types/nodemailer": "^7.0.1",
     "axios": "^1.13.2",
     "bcryptjs": "^3.0.2",
